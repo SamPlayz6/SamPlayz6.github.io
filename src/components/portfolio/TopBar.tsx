@@ -90,7 +90,7 @@ export default function TopBar({ isDarkMode, onToggleDarkMode }: TopBarProps) {
 
           {/* LinkedIn */}
           <a
-            href="https://ie.linkedin.com/in/sam-dunning-38a405214"
+            href="https://www.linkedin.com/in/sam-dunning/"
             title="LinkedIn"
             className="p-0"
             target="_blank"

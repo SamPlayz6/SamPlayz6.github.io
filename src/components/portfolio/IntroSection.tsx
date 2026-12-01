@@ -62,7 +62,7 @@ export default function IntroSection() {
               </svg>
             </a>
             <a
-              href="https://ie.linkedin.com/in/sam-dunning-38a405214"
+              href="https://www.linkedin.com/in/sam-dunning/"
               title="LinkedIn"
               target="_blank"
               rel="noopener noreferrer"
