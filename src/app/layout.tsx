@@ -59,6 +59,7 @@ const personSchema = {
   sameAs: [
     'https://github.com/SamPlayz6',
     'https://www.linkedin.com/in/sam-dunning/',
+    'https://www.instagram.com/samdunning6/',
     'https://mathmate.ie/about',
   ],
 }
