@@ -43,7 +43,7 @@ export default function Footer() {
           rel="noopener noreferrer"
           className="text-portfolio-link-light dark:text-portfolio-link-dark hover:underline"
         >
-          Math Mate
+          MathMate
         </a>
       </p>
     </footer>

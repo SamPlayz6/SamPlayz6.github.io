@@ -24,7 +24,7 @@ export default function IntroSection() {
               rel="noopener noreferrer"
               className="hover:underline"
             >
-              Math Mate
+              MathMate
             </a>{' '}
             | Full-Stack & AI Developer
           </p>
@@ -43,7 +43,7 @@ export default function IntroSection() {
           <div className="my-4 flex gap-4">
             <a
               href="https://mathmate.ie"
-              title="Math Mate"
+              title="MathMate"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -91,9 +91,9 @@ export default function IntroSection() {
               rel="noopener noreferrer"
               className="text-portfolio-link-light dark:text-portfolio-link-dark hover:underline"
             >
-              Math Mate
+              MathMate
             </a>
-            , an online maths tutor for the Irish Junior Cycle and Leaving Cert curriculum. Alongside Math Mate, I work as a freelance full-stack developer, building AI products for clients end to end. My experience spans research at Tyndall Institute, cybersecurity at Kerry Group, and an LLM reinforcement-learning final year project. Always excited about using AI and software to solve meaningful problems and make the world a bit better!
+            , an online maths tutor for the Irish Junior Cycle and Leaving Cert curriculum. Alongside MathMate, I work as a freelance full-stack developer, building AI products for clients end to end. My experience spans research at Tyndall Institute, cybersecurity at Kerry Group, and an LLM reinforcement-learning final year project. Always excited about using AI and software to solve meaningful problems and make the world a bit better!
           </p>
         </div>
       </div>

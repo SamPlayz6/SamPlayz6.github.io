@@ -1,14 +1,70 @@
 import type { Metadata } from 'next'
 import './globals.css'
 
-const siteTitle = 'Sam Dunning - AI & Full-Stack Developer'
+const siteTitle = 'Sam Dunning | AI & Full-Stack Developer, Founder of MathMate'
 const siteDescription =
-  'AI and full-stack developer, and First Class Data Science graduate, building AI products end to end.'
+  'Sam Dunning is an AI and full-stack developer in Cork, Ireland, a First Class Data Science graduate of University College Cork, and the founder of MathMate.'
+
+// Structured data: tells search engines in their own format that this page
+// is about one specific person, and which other profiles are the same person.
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': 'https://sdd.ie/#sam-dunning',
+  name: 'Sam Dunning',
+  url: 'https://sdd.ie',
+  image: 'https://sdd.ie/images/profile-pic.jpg',
+  jobTitle: 'AI & Full-Stack Developer',
+  description: siteDescription,
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Cork',
+    addressCountry: 'IE',
+  },
+  alumniOf: {
+    '@type': 'CollegeOrUniversity',
+    name: 'University College Cork',
+    url: 'https://www.ucc.ie',
+  },
+  worksFor: {
+    '@type': 'Organization',
+    name: 'MathMate',
+    url: 'https://mathmate.ie',
+  },
+  award: 'yieldHUB Excellence in Data Science Award',
+  knowsAbout: [
+    'Data science',
+    'Statistics',
+    'Machine learning',
+    'Large language models',
+    'Full-stack web development',
+    'React',
+    'TypeScript',
+    'Python',
+  ],
+  sameAs: [
+    'https://github.com/SamPlayz6',
+    'https://ie.linkedin.com/in/sam-dunning-38a405214',
+    'https://mathmate.ie/about',
+  ],
+}
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Sam Dunning',
+  url: 'https://sdd.ie',
+  author: { '@id': 'https://sdd.ie/#sam-dunning' },
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://sdd.ie'),
   title: siteTitle,
   description: siteDescription,
+  authors: [{ name: 'Sam Dunning', url: 'https://sdd.ie' }],
+  creator: 'Sam Dunning',
+  alternates: { canonical: '/' },
+  robots: { index: true, follow: true },
   icons: {
     icon: '/images/x-icon.png',
     shortcut: '/images/x-icon.png',
@@ -50,6 +106,14 @@ export default function RootLayout({
         <link
           href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Handlee&display=swap"
           rel="stylesheet"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
       </head>
       <body className="font-kalam">{children}</body>
